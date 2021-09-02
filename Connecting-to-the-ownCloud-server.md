@@ -12,7 +12,10 @@ The ownCloud Desktop Sync client supports synchronization of the files and direc
 4. Choose one of the following options to setup local folders:
 * Select **Sync everything from server** to sync all your local files with the ownCloud server.
 * Select **Choose what to sync** to sync only required local files or folders with the ownCloud server.
+
+  <img width="463" alt="Setup local folder option" src="https://user-images.githubusercontent.com/89831069/131791636-54d20489-e437-4b11-a00e-e644ed0955a1.PNG">
 **Note:** _ownCloud_ is the default local sync folder in your directory. You can change this directory, if required.
+
 5. Click the **Connect** button. The desktop sync client starts to connect to the ownCloud server and to synchronize your files.
 6. Click the **Finish** button.
 
