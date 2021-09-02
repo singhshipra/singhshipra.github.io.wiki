@@ -6,9 +6,9 @@ The ownCloud Desktop Sync client supports synchronization of the files and direc
 ## Prerequisite
 * Download the latest version of the ownCloud Desktop Sync Client from the ownCloud download page. 
 ## To connect to the ownCloud server using a desktop client
-1. Open the ownCloud desktop sync client. The installation wizard appears.
-2. Type the URL of the ownCloud server and click **Next**.
-3. Type the ownCloud login credentials and click **Next**.
+1. Open the ownCloud desktop sync client. The ownCloud Connection Wizard appears.
+2. Type the URL of the ownCloud server, and click **Next**.
+3. Type the ownCloud login credentials, and click **Next**.
 4. Choose one of the following options to setup local folders:
 * Select **Sync everything from server** to sync all your local files with the ownCloud server.
 * Select **Choose what to sync** to sync only required local files or folders with the ownCloud server.
