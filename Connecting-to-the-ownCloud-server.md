@@ -28,5 +28,6 @@ The ownCloud Desktop Sync client supports synchronization of the files and direc
 2. Type the ownCloud server URL. 
 3. Type your login name and password.
 4. Click the **Connect** button. The Android client starts to connect to the ownCloud server.
+<img width="253" alt="Mobile connection" src="https://user-images.githubusercontent.com/89831069/131796511-6051033e-4703-4e29-8a84-424d5bd37749.PNG">
 
 **Note:** If a warning message appears to notify that the ownCloud SSL certificate is not to be trusted, click **YES** to accept the certificate and proceed.
