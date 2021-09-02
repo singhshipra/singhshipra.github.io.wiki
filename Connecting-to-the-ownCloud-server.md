@@ -3,7 +3,7 @@ The ownCloud Desktop Sync client supports synchronization of the files and direc
 
 **Note:** It is recommended to keep your ownCloud server and ownCloud Desktop Sync client updated.
 
-## Prerequisites
+## Prerequisite
 * Download the latest version of the ownCloud Desktop Sync Client from the ownCloud download page. 
 ## To install and connect to the ownCloud server using a desktop client
 1. Double-click the _ownCloud Desktop Sync Client.exe_ file. The installation wizard appears.
@@ -17,7 +17,7 @@ The ownCloud Desktop Sync client supports synchronization of the files and direc
 6. Click the **Finish** button.
 
 # Connecting to the Owncloud server using a mobile/Android client
-## Prerequisites
+## Prerequisite
 * Download the latest version of the ownCloud Android application from the ownCloud download page. 
 ## To connect to the ownCloud server using an Android client
 1. Open the ownCloud Android application in your mobile.
